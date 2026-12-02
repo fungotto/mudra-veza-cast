@@ -1,34 +1,18 @@
 <!DOCTYPE html>
-<html lang="sk">
+<html lang="sk" class="tc-page">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Múdra veža – TV prijímač</title>
-<link rel="stylesheet" href="style.css?v=0.1.0">
-<!-- Google Cast Application Framework (CAF) receiver SDK -->
+<link rel="stylesheet" href="tvconnect/tc.css?v=0.2.0">
+<!-- Google Cast Application Framework (CAF) – prijímač -->
 <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
 </head>
-<body>
-<main id="app">
-  <svg class="tower" viewBox="0 0 120 200" aria-hidden="true">
-    <defs>
-      <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#ffd76a"/><stop offset="1" stop-color="#c9952b"/>
-      </linearGradient>
-    </defs>
-    <polygon points="60,6 84,46 36,46" fill="url(#g)"/>
-    <rect x="40" y="46" width="40" height="120" rx="4" fill="#2b2f7a" stroke="url(#g)" stroke-width="4"/>
-    <rect x="54" y="62" width="12" height="16" rx="6" fill="#ffd76a"/>
-    <rect x="54" y="96" width="12" height="16" rx="6" fill="#ffd76a" opacity=".8"/>
-    <rect x="52" y="134" width="16" height="32" rx="8" fill="#ffd76a" opacity=".6"/>
-    <rect x="24" y="166" width="72" height="18" rx="6" fill="url(#g)"/>
-  </svg>
-  <h1>Múdra veža</h1>
-  <p id="status" class="status">Pripravujem prijímač…</p>
-  <p id="hint" class="hint">Hru ovládaj z telefónu v aplikácii Múdra veža.</p>
-  <section id="screen" class="screen" hidden></section>
-</main>
-<footer id="ver">TV prijímač 0.1.0</footer>
-<script src="receiver.js?v=0.1.0"></script>
+<body class="tc">
+<div id="stage" class="tc-stage"></div>
+<script src="tvconnect/qr.js?v=0.2.0"></script>
+<script src="tvconnect/cast-client.js?v=0.2.0"></script>
+<script src="tvconnect/tc-display.js?v=0.2.0"></script>
+<script src="tvconnect/tv.js?v=0.2.0"></script>
 </body>
 </html>
